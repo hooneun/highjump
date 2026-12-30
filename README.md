@@ -8,6 +8,7 @@ Highjump is a fast and intuitive CLI tool for bookmarking directories and naviga
 
 - **Bookmark current directory:** Easily save your current working directory.
 - **Interactive fuzzy search:** Find and jump to saved directories using keyboard arrows, typing path names, or selecting index numbers.
+- **Frequent paths first:** The picker and `--list` rank bookmarks by jump count. Existing path lists start at zero and are upgraded on the next save.
 - **Persistent storage:** Paths are securely saved in `~/.highjump_paths.json`.
 
 ## Installation
